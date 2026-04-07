@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+data/raw/
+data/clean/
+mlflow/mlflow.db
+mlflow/mlruns/
+models/*.pkl
+models/*.h5
+models/*.json
+*.log
+.DS_Store
+airflow/logs/
+airflow/plugins/
